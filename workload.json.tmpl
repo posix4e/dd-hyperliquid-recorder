@@ -1,0 +1,16 @@
+{
+  "app_name": "dd-hyperliquid-recorder",
+  "expose": { "hostname_label": "rec", "port": 5101 },
+  "github_release": {
+    "repo": "posix4e/dd-hyperliquid-recorder",
+    "asset": "dd-hyperliquid-recorder",
+    "rename": "dd-hyperliquid-recorder"
+  },
+  "env": [
+    "PORT=5101",
+    "POLL_INTERVAL_SECS=60",
+    "DD_ITA_API_KEY=${DD_ITA_API_KEY}",
+    "RUST_LOG=info,dd_hyperliquid_recorder=debug"
+  ],
+  "cmd": ["/var/lib/easyenclave/bin/dd-hyperliquid-recorder"]
+}
